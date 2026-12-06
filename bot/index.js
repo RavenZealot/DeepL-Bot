@@ -23,7 +23,7 @@ const messenger = require('../utils/messenger');
 const DISCORD = new Discord.Client({ intents: [Discord.GatewayIntentBits.Guilds] });
 
 // DeepL API クライアントを作成
-const DEEPL = new DeepL.Translator(process.env.DEEPL_API_KEY);
+const DEEPL = new DeepL.DeepLClient(process.env.DEEPL_API_KEY);
 
 const commands = {};
 
